@@ -18,6 +18,6 @@ SDK 的封装基于移动团队的 cordova 的封装和[微信 jssdk](http://mp.
 import SDK from 'bh-mobile-sdk'
 
 SDK.init(() => {
-  // 只有在这才能开始获得 Hybrid 的能力	
+  // 只有在这才能开始获得 Hybrid 的能力
 })
 ```
